@@ -1,0 +1,10 @@
+FPS = 60
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+DARK_W = (183, 243, 255)
+BLUE = (50, 70, 100)
+BROWN = (50, 50, 50)
+WIDTH, HEIGHT = 1275, 600
+NAME = "Moose"
+LARGE = (50, 100)
+SMALL = (25, 50)
